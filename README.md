@@ -7,21 +7,21 @@
 ## 📁 网站列表
 
 ### 🍖 餐饮 Restaurants
-| 网站 | 品牌 | URL |
-|------|------|-----|
-| [炭魂 Charcoal Soul](restaurants/charcoal-soul/) | 炭火直火燒肉 | https://charcoal-soul-288cx7.surge.sh |
+| 网站 | 品牌 | 源码 | 演示链接 |
+|------|------|------|---------|
+| [炭魂 Charcoal Soul](restaurants/charcoal-soul/) | 炭火直火燒肉 | GitHub | https://charcoal-soul-288cx7.surge.sh |
 
 ### 🏠 服务业 Services
-| 网站 | 品牌 | URL |
-|------|------|-----|
-| [住易達 HouseAPI](services/house-agent-crm/) | 房仲业务 CRM | https://house-agent-crm-49rg8i.surge.sh |
+| 网站 | 品牌 | 源码 | 演示链接 |
+|------|------|------|---------|
+| [住易達 HouseAPI](services/house-agent-crm/) | 房仲业务 CRM | GitHub | https://house-agent-crm-49rg8i.surge.sh |
 
 ### 🧘 生活风格 Lifestyle
-| 网站 | 品牌 | URL |
-|------|------|-----|
-| [Yoga Flow](lifestyle/yoga-flow/) | 瑜伽教室 | https://yoga-flow-002575.surge.sh |
-| [PawStyle 寵物美學](lifestyle/pawstyle/) | 高端寵物美容 | https://pawstyle-419364.surge.sh |
-| [Bloom Coffee](lifestyle/bloom-coffee/) | 都市精品咖啡 | https://bloom-coffee-6d74dc.surge.sh |
+| 网站 | 品牌 | 源码 | 演示链接 |
+|------|------|------|---------|
+| [Yoga Flow](lifestyle/yoga-flow/) | 瑜伽教室 | GitHub | https://yoga-flow-002575.surge.sh |
+| [PawStyle 寵物美學](lifestyle/pawstyle/) | 高端寵物美容 | GitHub | https://pawstyle-419364.surge.sh |
+| [Bloom Coffee](lifestyle/bloom-coffee/) | 都市精品咖啡 | GitHub | https://bloom-coffee-6d74dc.surge.sh |
 
 ---
 

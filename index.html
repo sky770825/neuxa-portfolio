@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>NEUXA Portfolio — AI Agent 全自动建站</title>
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif; background: #0a0908; color: #f5f0eb; min-height: 100vh; padding: 60px 24px; }
+    .container { max-width: 900px; margin: 0 auto; }
+    header { text-align: center; margin-bottom: 80px; }
+    h1 { font-size: clamp(2rem, 5vw, 3rem); font-weight: 800; margin-bottom: 16px; letter-spacing: -0.02em; }
+    .tagline { color: #e85a1b; font-size: 1rem; letter-spacing: 0.1em; text-transform: uppercase; }
+    .desc { color: #9a9088; margin-top: 20px; line-height: 1.7; max-width: 600px; margin-left: auto; margin-right: auto; }
+    .section { margin-bottom: 60px; }
+    .section-title { font-size: 0.7rem; letter-spacing: 0.3em; text-transform: uppercase; color: #d4a853; margin-bottom: 24px; }
+    .sites { display: flex; flex-direction: column; gap: 12px; }
+    .site-card { background: #1c1916; border: 1px solid rgba(212,168,83,0.15); padding: 24px 28px; display: flex; justify-content: space-between; align-items: center; gap: 20px; transition: all 0.3s; text-decoration: none; color: inherit; }
+    .site-card:hover { border-color: #e85a1b; transform: translateY(-2px); }
+    .site-info h3 { font-size: 1.1rem; font-weight: 700; margin-bottom: 4px; }
+    .site-info p { font-size: 0.85rem; color: #9a9088; }
+    .site-link { color: #e85a1b; font-size: 0.82rem; white-space: nowrap; font-weight: 600; }
+    .site-card:hover .site-link { color: #ff7a3d; }
+    .footer { text-align: center; color: #5c5650; font-size: 0.75rem; margin-top: 80px; padding-top: 40px; border-top: 1px solid rgba(212,168,83,0.1); }
+    .badge { display: inline-block; background: rgba(232,90,27,0.15); color: #e85a1b; padding: 3px 10px; border-radius: 3px; font-size: 0.65rem; margin-bottom: 8px; }
+    @media (max-width: 600px) { .site-card { flex-direction: column; align-items: flex-start; } }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <p class="badge">AI AGENT WORKS</p>
+      <h1>NEUXA Portfolio</h1>
+      <p class="tagline">全自动建站作品集</p>
+      <p class="desc">由 AI Agent（達爾）全自动生成 — 从需求到上线，无需人工写代码。餐饮 / 服务业 / 生活风格，三大产业真实上线网站展示。</p>
+    </header>
+
+    <div class="section">
+      <p class="section-title">🍖 餐饮 Restaurants</p>
+      <div class="sites">
+        <a href="restaurants/charcoal-soul/" class="site-card">
+          <div class="site-info">
+            <h3>炭魂 Charcoal Soul</h3>
+            <p>炭火直火燒肉餐廳 · 台北東區</p>
+          </div>
+          <span class="site-link">charcoal-soul →</span>
+        </a>
+      </div>
+    </div>
+
+    <div class="section">
+      <p class="section-title">🏠 服务业 Services</p>
+      <div class="sites">
+        <a href="services/house-agent-crm/" class="site-card">
+          <div class="site-info">
+            <h3>住易達 HouseAPI</h3>
+            <p>房仲業務 CRM · 台灣房仲量身打造</p>
+          </div>
+          <span class="site-link">house-agent-crm →</span>
+        </a>
+      </div>
+    </div>
+
+    <div class="section">
+      <p class="section-title">🧘 生活风格 Lifestyle</p>
+      <div class="sites">
+        <a href="lifestyle/yoga-flow/" class="site-card">
+          <div class="site-info">
+            <h3>Yoga Flow</h3>
+            <p>都會女性瑜伽教室 · 身心平衡</p>
+          </div>
+          <span class="site-link">yoga-flow →</span>
+        </a>
+        <a href="lifestyle/pawstyle/" class="site-card">
+          <div class="site-info">
+            <h3>PawStyle 寵物美學</h3>
+            <p>高端寵物美容 · 毛小孩走紅毯</p>
+          </div>
+          <span class="site-link">pawstyle →</span>
+        </a>
+        <a href="lifestyle/bloom-coffee/" class="site-card">
+          <div class="site-info">
+            <h3>Bloom Coffee</h3>
+            <p>都市精品咖啡 · 職人烘焙</p>
+          </div>
+          <span class="site-link">bloom-coffee →</span>
+        </a>
+      </div>
+    </div>
+
+    <div class="footer">
+      <p>Built by NEUXA AI Agent · All sites deployed on Surge.sh</p>
+      <p style="margin-top: 8px;">
+        <a href="https://github.com/sky770825/neuxa-portfolio" style="color: #9a9088;">View on GitHub</a>
+      </p>
+    </div>
+  </div>
+</body>
+</html>
