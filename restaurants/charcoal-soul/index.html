@@ -1,0 +1,221 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>炭魂 Charcoal Soul — 炭火直火燒肉</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Serif+TC:wght@400;700;900&family=Inter:wght@300;400;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<!-- NAV -->
+<nav class="navbar">
+  <div class="nav-brand">
+    <span class="brand-en">CHARCOAL SOUL</span>
+    <span class="brand-zh">炭魂</span>
+  </div>
+  <ul class="nav-links">
+    <li><a href="#home">首頁</a></li>
+    <li><a href="#concept">品牌精神</a></li>
+    <li><a href="#menu">菜單</a></li>
+    <li><a href="#gallery">空間</a></li>
+    <li><a href="#reserve" class="btn-reserve">立即訂位</a></li>
+  </ul>
+  <button class="nav-toggle" aria-label="選單">
+    <span></span><span></span><span></span>
+  </button>
+</nav>
+
+<!-- HERO -->
+<section id="home" class="hero">
+  <div class="hero-bg">
+    <div class="ember ember-1"></div>
+    <div class="ember ember-2"></div>
+    <div class="ember ember-3"></div>
+    <div class="ember ember-4"></div>
+    <div class="hero-gradient"></div>
+  </div>
+  <div class="hero-content">
+    <p class="hero-kicker">台北 · 東區 · 炭火直火</p>
+    <h1 class="hero-title">炙燒的靈魂<br>從炭火中重生</h1>
+    <p class="hero-sub">精選日本A5和牛 / 備長炭直火 / 十五年燒肉職人</p>
+    <div class="hero-actions">
+      <a href="#reserve" class="btn-primary">線上訂位</a>
+      <a href="#menu" class="btn-ghost">探索菜單</a>
+    </div>
+  </div>
+  <div class="hero-scroll">
+    <span>SCROLL</span>
+    <div class="scroll-line"></div>
+  </div>
+</section>
+
+<!-- CONCEPT -->
+<section id="concept" class="section concept">
+  <div class="container">
+    <div class="section-tag">BRAND CONCEPT</div>
+    <h2 class="section-title">炭火，是最古老的烹飪語言</h2>
+    <div class="concept-grid">
+      <div class="concept-card">
+        <div class="concept-num">01</div>
+        <h3>備長炭直火</h3>
+        <p>選用日本紀州備長炭，800°C 高溫鎖住肉汁，每一口都是炭火與肉的對話。</p>
+      </div>
+      <div class="concept-card">
+        <div class="concept-num">02</div>
+        <h3>日本A5和牛</h3>
+        <p>產地直送，從牧場到餐桌不超過72小時。每一塊肉都有身份證。</p>
+      </div>
+      <div class="concept-card">
+        <div class="concept-num">03</div>
+        <h3>職人精神</h3>
+        <p>十五年專注燒肉的老師傅，每一剪都是經驗的累積，每一翻都是時間的藝術。</p>
+      </div>
+    </div>
+    <div class="concept-quote">
+      <blockquote>「好的燒肉，是炭火、肉、人之間的默契。」</blockquote>
+      <cite>— 炭魂創辦人</cite>
+    </div>
+  </div>
+</section>
+
+<!-- MENU -->
+<section id="menu" class="section menu">
+  <div class="container">
+    <div class="section-tag">MENU</div>
+    <h2 class="section-title">炭火淬鍊的味覺記憶</h2>
+    <div class="menu-categories">
+      <button class="menu-tab active" data-category="grill">炭火燒肉</button>
+      <button class="menu-tab" data-category="course">套餐組合</button>
+      <button class="menu-tab" data-category="drinks">調飲</button>
+    </div>
+    <div class="menu-grid" id="menu-grid">
+      <!-- Items populated by JS -->
+    </div>
+  </div>
+</section>
+
+<!-- GALLERY -->
+<section id="gallery" class="section gallery">
+  <div class="container">
+    <div class="section-tag">SPACE</div>
+    <h2 class="section-title">走進炭火的暖色世界</h2>
+    <div class="gallery-grid">
+      <div class="gallery-item gallery-main">
+        <div class="gallery-overlay">
+          <span>吧台區</span>
+          <p>近距離觀賞職人燒肉技藝</p>
+        </div>
+      </div>
+      <div class="gallery-item">
+        <div class="gallery-overlay">
+          <span>包廂</span>
+          <p>隱密空間，適合商務聚會</p>
+        </div>
+      </div>
+      <div class="gallery-item">
+        <div class="gallery-overlay">
+          <span>炭火區</span>
+          <p>開放式炭烤台，火光溫暖</p>
+        </div>
+      </div>
+      <div class="gallery-item">
+        <div class="gallery-overlay">
+          <span>酒廊</span>
+          <p>精選清酒與威士忌佐餐</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- RESERVE -->
+<section id="reserve" class="section reserve">
+  <div class="reserve-bg"></div>
+  <div class="container">
+    <div class="reserve-content">
+      <div class="section-tag light">RESERVATION</div>
+      <h2 class="section-title light">用炭火，預訂一場味覺旅程</h2>
+      <p class="reserve-desc">為確保最佳用餐體驗，建議提前 3 天預訂。<br>包廂最低消費 NT$8,000。</p>
+      <form class="reserve-form" id="reserve-form">
+        <div class="form-row">
+          <div class="form-group">
+            <label>姓名</label>
+            <input type="text" name="name" placeholder="王先生" required>
+          </div>
+          <div class="form-group">
+            <label>電話</label>
+            <input type="tel" name="phone" placeholder="0912-345-678" required>
+          </div>
+        </div>
+        <div class="form-row">
+          <div class="form-group">
+            <label>日期</label>
+            <input type="date" name="date" required>
+          </div>
+          <div class="form-group">
+            <label>人數</label>
+            <select name="guests" required>
+              <option value="">選擇人數</option>
+              <option>2人</option>
+              <option>4人</option>
+              <option>6人</option>
+              <option>8人</option>
+              <option>10人以上（請來電）</option>
+            </select>
+          </div>
+        </div>
+        <div class="form-group full">
+          <label>特殊需求</label>
+          <textarea name="note" rows="3" placeholder="過敏食材、慶祝場合、包廂需求..."></textarea>
+        </div>
+        <button type="submit" class="btn-submit">送出訂位需求</button>
+      </form>
+      <div class="reserve-info">
+        <div class="info-item">
+          <span class="info-icon">📍</span>
+          <div>
+            <strong>台北市大安區忠孝東路四段101號</strong>
+            <p>捷運忠孝敦化站3號出口，步行3分鐘</p>
+          </div>
+        </div>
+        <div class="info-item">
+          <span class="info-icon">🕐</span>
+          <div>
+            <strong>17:30 - 01:00</strong>
+            <p>最後進場 23:00 / 週一公休</p>
+          </div>
+        </div>
+        <div class="info-item">
+          <span class="info-icon">📞</span>
+          <div>
+            <strong>02-2771-0022</strong>
+            <p>10人以上訂位請來電</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer class="footer">
+  <div class="container">
+    <div class="footer-brand">
+      <span class="brand-en">CHARCOAL SOUL</span>
+      <span class="brand-zh">炭魂</span>
+    </div>
+    <div class="footer-social">
+      <a href="#" aria-label="Instagram">IG</a>
+      <a href="#" aria-label="Facebook">FB</a>
+      <a href="#" aria-label="LINE">LINE</a>
+    </div>
+    <p class="footer-copy">© 2026 炭魂 Charcoal Soul. All rights reserved.</p>
+  </div>
+</footer>
+
+<script src="js/main.js"></script>
+</body>
+</html>
